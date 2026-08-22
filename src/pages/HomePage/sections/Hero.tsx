@@ -10,9 +10,9 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroSplitVerticalMarquee
-          tag="Expertos en movilidad"
-          title="Tu patinete eléctrico, siempre a punto"
-          description="Dominiscoot: Servicio técnico profesional, reparaciones rápidas y mantenimiento preventivo para que nada te pare."
+          tag="Reparaciones y Mantenimiento"
+          title="Tu patinete eléctrico, siempre a punto y seguro"
+          description="En Dominiscoot ofrecemos servicio técnico profesional, diagnóstico avanzado, reparaciones rápidas y mantenimiento preventivo para todas las marcas."
           primaryButton={{
             text: "Reparar ahora",
             href: "#contact",
