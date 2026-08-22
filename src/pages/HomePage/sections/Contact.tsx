@@ -14,7 +14,7 @@ export default function ContactSection(): React.JSX.Element {
           text="¡Trae tu patinete a Dominiscoot y vuelve a rodar!"
           primaryButton={{
             text: "WhatsApp",
-            href: "https://wa.me/34612345678",
+            href: "https://wa.me/34642437159",
           }}
           secondaryButton={{
             text: "Email",
