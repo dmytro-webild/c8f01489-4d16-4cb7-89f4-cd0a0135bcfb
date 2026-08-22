@@ -8,35 +8,13 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 
 export default function Layout() {
   const navItems = [
-  {
-    "name": "Inicio",
-    "href": "#hero"
-  },
-  {
-    "name": "Servicios",
-    "href": "#features"
-  },
-  {
-    "name": "Reparaciones",
-    "href": "#metrics"
-  },
-  {
-    "name": "Contacto",
-    "href": "#contact"
-  },
-  {
-    "name": "About",
-    "href": "#about"
-  },
-  {
-    "name": "Product",
-    "href": "#product"
-  },
-  {
-    "name": "Pricing",
-    "href": "#pricing"
-  }
-];
+    { name: "Inicio", href: "#hero" },
+    { name: "Servicios", href: "#features" },
+    { name: "Galería", href: "#product" },
+    { name: "Tarifas", href: "#pricing" },
+    { name: "Opiniones", href: "#testimonials" },
+    { name: "Contacto", href: "#contact" },
+  ];
 
   return (
     <StyleProvider buttonVariant="bounce" siteBackground="floatingGradient" heroBackground="cornerGlow">
